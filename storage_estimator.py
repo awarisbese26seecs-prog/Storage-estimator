@@ -1,4 +1,6 @@
 # Taking inputs of number of files from the user.
+#------------Task1-----------------
+# Python takes input from the user as a string, so we need to convert it to an integer using int() function.
 numberoffiles=int(input("Enter the number of files:"))
 averagesizemb=float(input("Enter the average file size in mb:"))
 # Calculating tatal mbs and gb's and giving results
@@ -18,6 +20,7 @@ print(student_name)
 print(file_count)
 print(average_size_mb)
 print(back_up_required)
+# Used to check the data types of the variables
 print(type(student_name),type(file_count),type(average_size_mb),type(back_up_required))
 #---------- Task3-----------------
 #Taking inputs of name, number of files and average file size from the user.
