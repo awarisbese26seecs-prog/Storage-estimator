@@ -1,4 +1,4 @@
-# Storage Estimator
+# Storage Estimator - Feature version
 ## Purpose:
 Used to estimate the total size of the file.
 ## How to run:
