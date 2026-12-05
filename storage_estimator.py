@@ -8,7 +8,7 @@ total_mb=numberoffiles*averagesizemb
 total_gb=total_mb/1024
 print("------------Task1-----------------")
 print("Total size of mb",total_mb)
-print("Total size in gb",total_gb)
+print("Total size in gb",round(total_gb,2))#round of gb to 2 decimal places.
 
 # ------------Task2-----------------
 student_name=("Ali Waris")
@@ -32,6 +32,8 @@ average_size_mb=float(input("Enter the average file size in MB:"))
 #Calculating total storage in MB and giving results
 total_mb=file_count*average_size_mb
 print("Total storage in MB:",total_mb)
+total_gb=total_mb/1024
+print("Total storage in GB:",total_gb)
 
 #---------- Task4-----------------
 #Taking inputs from the user
