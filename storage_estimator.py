@@ -8,7 +8,7 @@ total_mb=numberoffiles*averagesizemb
 total_gb=total_mb/1024
 print("------------Task1-----------------")
 print("Total size of mb",total_mb)
-print("Total size in gb",total_gb)
+print("Total size in gb",round(total_gb,2))#round of gb to 2 decimal places.
 
 # ------------Task2-----------------
 student_name=("Ali Waris")
