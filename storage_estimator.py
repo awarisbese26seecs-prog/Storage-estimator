@@ -54,22 +54,3 @@ print("Total storage (MB):",total_mb)
 print("Approx. total storage (GB):",total_gb)
 print("Ideal transfer time (seconds):",transfer_seconds)
 print("Ideal transfer time (minutes):",transfer_minutes)
-
-#---------- Task5-----------------
-#----------corrected code---------
-#-----------A--------------------
-print("------------Task5-----------------")
-print("--------------PartA--------------------")
-name=input("Enter your name:")#added the circular bracket to fix syntax error
-print("Hello",name)
-#-----------B--------------------
-print("--------------PartB--------------------")
-age=int(input("Enter your age:"))#added int so that input return integer not string.
-next_age=age+1
-print(next_age)
-#-----------C--------------------
-print("--------------PartC--------------------")
-total_mb=2048
-total_gb=total_mb/1024 #total gb =total mb / 1024 instead of *
-print(total_gb)
-
